@@ -165,7 +165,6 @@
 ;; ===========================================
 ;; Node Management Functions
 ;; ===========================================
-
 ;; Register a node in the mesh network
 (define-public (register-node 
   (quantum-pubkey (buff 1312))
