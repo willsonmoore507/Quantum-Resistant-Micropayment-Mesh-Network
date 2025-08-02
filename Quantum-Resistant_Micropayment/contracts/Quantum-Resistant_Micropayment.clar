@@ -392,7 +392,6 @@
     (ok true)
   )
 )
-
 ;; Execute multi-hop micropayment
 (define-public (execute-micropayment
   (path (list 10 principal))
