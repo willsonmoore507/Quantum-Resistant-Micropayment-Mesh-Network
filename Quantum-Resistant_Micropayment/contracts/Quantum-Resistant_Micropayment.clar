@@ -131,7 +131,6 @@
 ;; ===========================================
 ;; Quantum Signature Verification
 ;; ===========================================
-
 ;; Simulate quantum-resistant signature verification (Dilithium-style)
 (define-private (verify-quantum-signature 
   (message (buff 256))
