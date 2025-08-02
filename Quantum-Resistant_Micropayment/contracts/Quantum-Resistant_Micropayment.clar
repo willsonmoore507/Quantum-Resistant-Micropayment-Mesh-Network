@@ -85,7 +85,6 @@
     last-updated-block: uint
   }
 )
-
 ;; Block timestamp tracking for ordering
 (define-map block-timestamps
   { block-num: uint }
