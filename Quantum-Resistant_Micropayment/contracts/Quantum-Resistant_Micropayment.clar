@@ -308,7 +308,6 @@
     true
   )
 )
-
 ;; Update channel state with quantum-resistant signature
 (define-public (update-channel-state
   (channel-id uint)
