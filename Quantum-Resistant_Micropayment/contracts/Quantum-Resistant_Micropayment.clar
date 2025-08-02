@@ -214,7 +214,6 @@
     (ok true)
   )
 )
-
 ;; Check if node is active (seen within last 100 blocks)
 (define-read-only (is-node-active (node-id principal))
   (match (map-get? mesh-nodes { node-id: node-id })
