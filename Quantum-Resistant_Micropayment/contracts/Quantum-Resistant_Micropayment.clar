@@ -415,7 +415,6 @@
     (ok true)
   )
 )
-
 ;; Helper function to process individual hop in payment
 (define-private (process-hop-payment 
   (node principal)
