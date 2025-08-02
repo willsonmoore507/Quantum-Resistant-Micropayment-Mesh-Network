@@ -470,7 +470,6 @@
     })
   )
 )
-
 ;; Force close expired channel
 (define-public (force-close-expired-channel (channel-id uint))
   (let (
